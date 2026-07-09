@@ -1,4 +1,4 @@
-# ChatBuddy — Java AI Chatbot (Task 3)
+# ChatBuddy — Java AI Chatbot 
 
 ## Structure
 ```
